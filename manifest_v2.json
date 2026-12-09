@@ -51,6 +51,10 @@
       "en": {
         "name": "MD GIANT HOUR",
         "description": "MD GIANT HOUR — giant hour, color changes with battery\nThe big number shows the hour, the little flower shows the minute, and steps, heart rate, date and battery sit around the edge. Free to take.\nCurrently supports Xiaomi Smart Band 10 / 11; Pro support coming later\nTo see the animations, AOD and how to use it, head over to Xiaohongshu (RedNote) @叫我Brin就好"
+      },
+      "ja": {
+        "name": "MD GIANT HOUR",
+        "description": "MD GIANT HOUR — 巨大な時、バッテリー残量で色が変化\n大きな数字で時、小さな花の中で分を読み、歩数・心拍数・日付・バッテリー残量が周りを囲みます。ご自由にどうぞ。\n現在、Xiaomi Smart Band 10 / 11に対応しています。Pro対応は今後予定しています。\n動きや常時表示(AOD)、使い方は小紅書（RedNote）@叫我Brin就好 をご覧ください。"
       }
     },
     "enableAstroBoxCreatorFeatures": true
